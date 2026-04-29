@@ -348,14 +348,9 @@ const Home = () => {
                 ].map((item, index) => (
                   <div
                     key={index}
-                    className="flex flex-col items-center snap-start shrink-0"
+                    className="flex flex-col items-center snap-start shrink-0 w-[45%] sm:w-[35%] md:w-[18%]"
                     // 🔥 Responsive width control
-                    style={{
-                      width:
-                        window.innerWidth < 768
-                          ? "calc(100% / 2.2)" // mobile → ~2 cards
-                          : "calc(100% / 5.5)", // desktop → same as before
-                    }}
+                    
                   >
                     <div className="w-36 h-36 md:w-60 md:h-60 rounded-full overflow-hidden">
                       <img
