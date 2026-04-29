@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+
+.cormorant {
+  font-family: 'Cormorant Upright', serif;
+}
+
+.aboreto {
+  font-family: 'Aboreto', cursive;
+}
+
+.prata {
+  font-family: 'Prata', serif;
+}
